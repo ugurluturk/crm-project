@@ -1,0 +1,2 @@
+[27-Oct-2020 13:27:44 UTC] PHP Warning:  require(/home/beymetinkeser/panel/vendor/autoload.php): failed to open stream: No such file or directory in /home/beymetinkeser/panel/artisan on line 18
+[27-Oct-2020 13:27:44 UTC] PHP Fatal error:  require(): Failed opening required '/home/beymetinkeser/panel/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php72/root/usr/share/pear') in /home/beymetinkeser/panel/artisan on line 18

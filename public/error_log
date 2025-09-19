@@ -1,0 +1,17 @@
+[27-Oct-2020 13:22:35 UTC] PHP Fatal error:  Uncaught ReflectionException: Class view does not exist in /home/beymetinkeser/panel/vendor/laravel/framework/src/Illuminate/Container/Container.php:809
+Stack trace:
+#0 /home/beymetinkeser/panel/vendor/laravel/framework/src/Illuminate/Container/Container.php(809): ReflectionClass->__construct('view')
+#1 /home/beymetinkeser/panel/vendor/laravel/framework/src/Illuminate/Container/Container.php(691): Illuminate\Container\Container->build('view')
+#2 /home/beymetinkeser/panel/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(796): Illuminate\Container\Container->resolve('view', Array, true)
+#3 /home/beymetinkeser/panel/vendor/laravel/framework/src/Illuminate/Container/Container.php(637): Illuminate\Foundation\Application->resolve('view', Array)
+#4 /home/beymetinkeser/panel/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(781): Illuminate\Container\Container->make('view', Array)
+#5 /home/beymetinkeser/panel/vendor/laravel/framework/src/Illuminate/Container/Container.php(1280): Ill in /home/beymetinkeser/panel/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 811
+[27-Oct-2020 13:27:29 UTC] PHP Warning:  require(/home/beymetinkeser/public_html/../panel/vendor/autoload.php): failed to open stream: No such file or directory in /home/beymetinkeser/public_html/index.php on line 34
+[27-Oct-2020 13:27:29 UTC] PHP Fatal error:  require(): Failed opening required '/home/beymetinkeser/public_html/../panel/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php72/root/usr/share/pear') in /home/beymetinkeser/public_html/index.php on line 34
+[27-Oct-2020 13:27:30 UTC] PHP Warning:  require(/home/beymetinkeser/public_html/../panel/vendor/autoload.php): failed to open stream: No such file or directory in /home/beymetinkeser/public_html/index.php on line 34
+[27-Oct-2020 13:27:30 UTC] PHP Fatal error:  require(): Failed opening required '/home/beymetinkeser/public_html/../panel/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php72/root/usr/share/pear') in /home/beymetinkeser/public_html/index.php on line 34
+[27-Oct-2020 13:27:34 UTC] PHP Warning:  require(/home/beymetinkeser/public_html/../panel/vendor/autoload.php): failed to open stream: No such file or directory in /home/beymetinkeser/public_html/index.php on line 34
+[27-Oct-2020 13:27:34 UTC] PHP Fatal error:  require(): Failed opening required '/home/beymetinkeser/public_html/../panel/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php72/root/usr/share/pear') in /home/beymetinkeser/public_html/index.php on line 34
+[27-Oct-2020 13:27:47 UTC] PHP Warning:  require(/home/beymetinkeser/public_html/../panel/vendor/autoload.php): failed to open stream: No such file or directory in /home/beymetinkeser/public_html/index.php on line 34
+[27-Oct-2020 13:27:47 UTC] PHP Fatal error:  require(): Failed opening required '/home/beymetinkeser/public_html/../panel/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php72/root/usr/share/pear') in /home/beymetinkeser/public_html/index.php on line 34
+[27-Oct-2020 13:29:03 UTC] PHP Fatal error:  Class 'Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance' not found in /home/beymetinkeser/panel/app/Http/Middleware/PreventRequestsDuringMaintenance.php on line 7
